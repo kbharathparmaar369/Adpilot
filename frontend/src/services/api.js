@@ -1,10 +1,17 @@
 import axios from "axios";
 
-// One shared Axios instance. Every service file uses it,
-// so the base URL (and later the JWT header) is set in one place.
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_URL,
-    timeout: 10000,
+  baseURL: import.meta.env.VITE_API_URL,
+  timeout: 10000,
+});
+
+// Attach the JWT to every request automatically.
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem("token");
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+  return config;
 });
 
 export default api;

@@ -7,7 +7,11 @@ from app.core.config import settings
 
 # The engine manages connections to PostgreSQL.
 # pool_pre_ping checks a connection is alive before using it.
-engine = create_engine(settings.database_url, pool_pre_ping=True)
+engine = create_engine(
+    settings.database_url,
+    pool_pre_ping=True,
+    connect_args={"prepare_threshold": None},
+)
 
 # A session is one unit of work with the database.
 SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)

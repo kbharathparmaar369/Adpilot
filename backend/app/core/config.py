@@ -13,6 +13,8 @@ class Settings(BaseSettings):
     environment: str = "development"
     database_url: str
     cors_origins: str = "http://localhost:5173"
+    secret_key: str
+    access_token_expire_minutes: int = 60 * 24  # tokens last 24 hours
 
     model_config = SettingsConfigDict(env_file=ROOT_DIR / ".env", extra="ignore")
 

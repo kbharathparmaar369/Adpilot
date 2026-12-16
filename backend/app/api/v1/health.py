@@ -4,7 +4,7 @@ from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
 from app.core.config import settings
-from app.database import get_db
+from app.core.database import get_db
 
 router = APIRouter(tags=["Health"])
 

@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy.exc import SQLAlchemyError
 
 from app import models  # noqa: F401  (registers the tables)
-from app.api.v1 import auth, health
+from app.api.v1 import auth, campaigns, dashboard, health, uploads
 from app.core.config import settings
 from app.core.database import Base, engine
 
@@ -40,3 +40,6 @@ app.add_middleware(
 
 app.include_router(health.router, prefix="/api/v1")
 app.include_router(auth.router, prefix="/api/v1")
+app.include_router(campaigns.router, prefix="/api/v1")
+app.include_router(dashboard.router, prefix="/api/v1")
+app.include_router(uploads.router, prefix="/api/v1")

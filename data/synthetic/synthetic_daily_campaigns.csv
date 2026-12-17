@@ -1,0 +1,541 @@
+campaign_name,platform,report_date,spend,impressions,clicks,conversions,revenue,status
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-17,3903.32,12292,466,18,30290.47,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-18,3653.24,12122,477,22,41140.03,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-19,3897.05,12063,509,27,46269.92,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-20,3956.55,12843,512,35,62513.23,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-21,3706.51,11588,455,19,34936.7,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-22,4220.97,14055,550,26,49441.8,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-23,3758.41,11890,455,21,38826.56,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-24,3712.15,11361,459,25,45503.09,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-25,4184.03,12651,507,28,49594.43,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-26,3843.3,11548,447,24,45291.48,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-27,3359.67,10384,408,21,39299.43,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-28,3605.18,11665,455,29,49242.12,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-29,3765.67,11117,455,23,41728.18,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-09-30,3836.67,12600,496,16,28250.3,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-01,3554.22,10851,444,17,31283.19,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-02,4007.96,12638,503,23,38404.48,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-03,3108.59,10730,407,18,34504.75,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-04,3824.31,11657,483,17,30081.28,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-05,3780.41,12806,467,19,31727.24,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-06,3756.1,12069,469,25,44461.45,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-07,3793.39,11017,444,20,36642.37,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-08,3845.2,13404,504,25,41902.46,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-09,3781.7,12609,498,27,50636.65,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-10,4843.87,13916,637,29,50078.22,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-11,3783.45,11601,449,28,50000.24,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-12,3215.33,11005,403,22,39857.94,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-13,3837.43,12943,504,24,47797.49,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-14,3910.02,11211,467,20,35718.05,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-15,3611.92,11960,462,23,38754.67,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-16,4175.09,12165,525,27,51773.58,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-17,3905.98,12210,478,28,50861.75,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-18,3501.85,10824,403,17,30013.72,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-19,4178.21,13402,506,34,61184.33,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-20,3865.43,11843,481,28,45233.57,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-21,3495.47,11953,457,25,47060.78,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-22,3375.77,10726,429,21,38817.04,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-23,4168.81,13283,527,26,47213.18,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-24,3963.08,10958,440,23,39633.79,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-25,3526.79,11724,434,16,27750.12,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-26,3075.46,11372,406,25,49974.84,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-27,3203.34,11491,439,21,41824.28,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-28,3719.78,10764,406,15,26502.86,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-29,4227.51,12327,535,33,60691.26,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-30,3651.99,11638,462,15,27313.43,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-10-31,3781.16,11466,469,22,39705.25,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-01,3678.02,12000,462,20,38832.04,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-02,4026.32,12370,475,15,27648.19,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-03,3264.12,10325,432,26,47417.1,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-04,3744.23,12050,474,24,46378.42,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-05,3052.52,9536,376,14,22986.53,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-06,4464.86,12314,535,22,39478.58,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-07,3556.68,10989,432,23,43837.24,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-08,4498.85,12421,540,28,50567.7,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-09,3948.65,11330,475,27,48771.07,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-10,4511.02,13124,544,38,68171.02,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-11,3491.87,10874,423,27,46136.67,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-12,3664.29,12031,451,22,40805.35,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-13,3241.73,9800,397,20,32286.17,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-14,4037.48,11432,470,23,43152.43,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-15,3852.34,11451,476,28,51081.26,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-16,3611.94,11171,443,29,49437.22,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-17,3912.26,11879,510,28,52527.85,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-18,4268.4,12010,512,21,42199.26,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-19,3314.37,11803,424,13,24932.17,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-20,3011.48,10461,392,16,29554.83,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-21,3649.89,12265,455,18,33144.2,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-22,4126.76,12673,510,17,29521.85,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-23,3740.87,11827,477,27,47954.01,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-24,3703.3,11887,495,19,30209.52,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-25,3797.18,11348,470,25,47987.29,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-26,3901.51,11933,509,21,35001.79,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-27,3796.79,11147,437,24,44048.51,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-28,3270.44,11001,450,18,31419.9,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-29,3546.28,11487,434,22,40250.75,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-11-30,3897.27,12347,526,28,49564.65,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-01,4330.22,13070,532,26,51660.13,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-02,3723.6,12066,486,27,48537.15,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-03,3377.45,12301,471,19,33415.67,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-04,3914.19,11718,514,28,49374.16,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-05,3719.81,11727,473,25,42430.64,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-06,4646.72,12006,542,34,62977.18,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-07,3865.41,11945,473,27,50217.37,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-08,4344.42,13041,531,21,39568.18,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-09,2975.59,10241,402,17,31969.63,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-10,3253.13,11309,418,29,53335.05,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-11,3696.22,11462,469,23,41221.77,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-12,4009.09,12759,519,32,62291.34,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-13,3351.62,11068,423,22,38723.78,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-14,4649.35,13396,539,22,37736.58,active
+[Synthetic] Brand Search - Normal,Google Ads,2026-12-15,3904.61,11569,473,22,41872.67,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-17,2341.12,12126,407,32,69769.12,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-18,2905.69,14695,510,37,82967.1,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-19,3321.47,15667,556,34,71475.9,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-20,3058.28,14915,530,48,104757.06,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-21,2844.0,14216,511,39,81940.31,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-22,3148.95,15227,494,38,78681.75,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-23,2788.48,13995,495,42,84768.87,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-24,2878.38,13462,461,32,68159.11,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-25,3120.77,15649,568,46,102390.5,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-26,2667.22,13291,475,44,93828.35,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-27,3484.23,16741,573,47,100642.05,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-28,2859.68,14506,542,41,88372.24,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-29,2591.16,12675,436,37,83534.75,active
+[Synthetic] Shopping - Strong,Google Ads,2026-09-30,2892.66,13206,478,50,113383.91,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-01,2988.78,12923,456,35,72750.6,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-02,3377.7,15704,558,46,92638.67,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-03,2987.76,14978,500,41,92374.12,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-04,2663.79,14372,438,40,91677.55,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-05,3688.14,15419,603,57,129319.28,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-06,3291.22,16502,562,41,88130.63,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-07,3237.09,14490,515,39,81665.99,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-08,2850.64,13901,481,39,90300.95,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-09,2735.36,13828,461,30,68315.49,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-10,2710.55,13757,481,42,90778.6,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-11,2546.26,13773,479,42,95945.01,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-12,2707.87,13631,450,36,80301.45,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-13,3043.75,15189,552,34,76730.95,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-14,2872.37,14553,486,25,56758.97,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-15,3590.1,15531,577,49,98186.34,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-16,3336.83,15100,513,44,98035.23,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-17,3301.08,16620,582,46,94608.58,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-18,3259.5,14938,520,39,85989.67,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-19,2818.77,14756,488,33,76444.98,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-20,3229.01,16231,569,46,107713.9,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-21,3347.72,16319,567,37,79047.97,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-22,3180.77,15303,522,43,95892.26,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-23,2627.89,13632,465,37,79854.19,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-24,3027.7,14096,471,43,103610.93,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-25,3454.49,15042,572,46,105507.51,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-26,3037.75,14151,519,41,91456.38,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-27,2893.7,15016,534,38,83951.04,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-28,3033.01,14167,516,33,73612.28,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-29,2716.21,13790,500,40,87027.74,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-30,3261.55,14875,519,42,98151.66,active
+[Synthetic] Shopping - Strong,Google Ads,2026-10-31,2547.29,14482,443,31,68331.56,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-01,3088.82,14625,538,44,98686.11,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-02,3052.0,15123,525,39,80321.6,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-03,3053.44,15083,499,32,73875.67,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-04,3935.14,16389,614,54,113649.99,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-05,3374.23,15143,514,32,70421.18,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-06,3503.41,15537,575,45,98565.01,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-07,3684.36,16128,588,51,114084.07,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-08,2242.53,11483,409,22,49555.62,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-09,2687.35,13605,459,47,104077.41,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-10,2683.48,13797,480,44,101273.89,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-11,3142.67,15041,518,56,116783.82,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-12,3428.43,16325,559,55,122388.36,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-13,3157.56,15882,566,61,143022.36,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-14,3193.23,14868,529,57,125028.3,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-15,2904.43,14124,484,36,77715.63,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-16,3647.34,15907,567,41,90435.3,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-17,3075.39,14671,504,58,131530.94,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-18,2572.63,12470,428,32,74580.47,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-19,3037.64,15243,520,39,88127.73,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-20,2939.7,13853,495,44,90133.79,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-21,3566.98,16766,591,45,104604.56,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-22,3043.71,14226,496,44,95690.22,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-23,2794.92,13088,437,31,68411.14,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-24,2868.12,15132,518,38,81108.35,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-25,3168.54,15010,546,39,89977.02,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-26,3763.32,16490,609,60,137545.45,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-27,3432.24,16784,579,38,88338.78,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-28,3177.98,14566,518,35,76092.06,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-29,3044.94,14778,510,39,81963.85,active
+[Synthetic] Shopping - Strong,Google Ads,2026-11-30,2951.46,14684,496,48,105796.56,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-01,2763.44,14893,521,48,105676.71,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-02,3575.34,15828,567,31,71482.66,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-03,3143.29,15327,521,42,91223.71,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-04,2950.91,13191,438,38,82080.22,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-05,2456.98,13620,431,36,73970.86,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-06,3226.28,16025,538,40,89607.6,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-07,3441.03,15735,546,46,94986.32,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-08,2924.89,13888,522,30,65662.09,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-09,2753.35,14219,480,43,98794.37,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-10,2597.04,14413,499,39,76148.43,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-11,3231.91,13565,506,37,84365.87,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-12,2999.26,14308,514,47,99302.64,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-13,3497.87,15031,541,48,111116.93,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-14,3069.44,15081,516,40,94673.89,active
+[Synthetic] Shopping - Strong,Google Ads,2026-12-15,2894.1,14043,498,42,100437.17,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-17,4190.35,19228,403,17,27132.6,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-18,3913.22,19815,379,17,29290.27,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-19,4233.74,22318,437,8,12416.16,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-20,4874.53,22592,460,22,31655.18,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-21,3977.48,21273,426,22,38726.18,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-22,4205.36,21318,429,16,25929.78,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-23,3702.56,21352,393,15,24064.18,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-24,3386.94,16664,343,22,33446.3,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-25,3556.98,21972,378,17,26281.85,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-26,4196.98,20646,424,18,26661.52,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-27,4205.32,21904,421,16,25892.83,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-28,4342.95,21547,437,12,17397.13,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-29,3888.48,18280,381,22,36024.65,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-09-30,4589.31,21052,478,17,27797.03,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-01,3689.32,19157,363,17,28445.67,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-02,3657.44,19825,391,10,16577.49,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-03,4590.58,23060,471,17,26854.61,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-04,4224.56,19395,405,10,16301.56,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-05,4066.16,18196,388,18,29993.93,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-06,3859.08,20647,379,14,22598.53,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-07,3760.68,20465,439,16,25389.25,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-08,3262.57,17196,345,16,24427.75,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-09,4153.83,18924,406,11,19238.84,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-10,3857.46,20964,415,12,18888.97,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-11,3963.03,19673,383,18,29738.52,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-12,4545.98,19985,409,18,30615.75,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-13,4451.04,22188,424,23,36851.56,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-14,4151.83,19652,388,15,22906.27,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-15,4626.25,21319,446,22,33564.98,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-16,3395.77,18610,341,11,14999.06,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-17,3868.51,18004,380,13,22296.25,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-18,4314.05,19769,401,20,31050.85,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-19,3911.15,19479,399,12,19090.36,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-20,4834.86,23679,475,19,29298.59,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-21,3817.67,18633,381,15,22367.69,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-22,3411.69,17716,323,11,15610.84,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-23,3615.86,19694,390,10,17364.68,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-24,4330.28,20719,426,15,23028.62,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-25,4015.57,21404,398,11,17580.04,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-26,3391.83,19003,359,13,19603.91,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-27,3846.02,21139,397,11,17890.66,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-28,4021.31,19661,403,9,14495.29,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-29,3717.52,20108,413,11,17785.06,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-30,3622.13,18856,401,24,33120.62,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-10-31,4089.3,19625,388,7,11104.58,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-01,3462.75,16584,341,11,16574.95,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-02,4047.1,23214,442,24,41311.43,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-03,4058.59,19582,408,13,20553.87,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-04,3355.06,17150,329,7,10794.37,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-05,3622.49,19069,374,7,11632.06,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-06,4249.52,21294,422,13,19607.29,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-07,3609.01,18495,358,9,13257.29,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-08,3957.44,20040,396,15,22485.13,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-09,4282.78,20047,421,8,12702.06,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-10,3694.2,20880,402,10,16754.21,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-11,3346.21,18424,360,10,15416.34,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-12,4260.23,20604,421,9,13631.33,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-13,3901.43,19912,420,9,15377.85,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-14,4119.4,20812,420,9,14218.29,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-15,4106.43,19931,400,8,11662.73,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-16,3949.17,20518,394,13,22022.53,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-17,4631.15,20307,429,5,8431.14,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-18,3447.06,18048,345,11,18554.37,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-19,3563.32,17175,360,11,18042.68,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-20,3338.9,16137,333,8,13548.5,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-21,4041.85,19714,380,11,17260.65,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-22,3292.35,19621,361,11,17713.19,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-23,4904.61,23819,450,19,29341.76,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-24,3927.82,20358,407,9,13249.4,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-25,3796.49,20216,413,11,17920.78,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-26,3519.79,18838,371,9,15284.46,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-27,3958.47,18976,391,8,13358.76,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-28,3426.39,19144,352,6,9796.9,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-29,4343.78,19254,430,15,23407.92,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-11-30,3909.67,20226,357,8,12966.28,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-01,3801.85,21639,429,10,15909.47,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-02,3592.51,18379,369,5,7464.65,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-03,4417.47,21675,403,5,8039.04,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-04,3606.75,18495,360,12,19170.4,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-05,3806.46,19656,364,8,12678.68,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-06,4027.01,18688,375,11,16445.61,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-07,4113.55,21073,405,7,11700.0,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-08,3527.34,18760,363,6,9901.82,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-09,5077.82,22735,506,12,18453.5,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-10,3564.1,18991,359,4,6669.48,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-11,4235.2,18531,422,8,13891.9,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-12,4466.56,21791,442,9,15452.9,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-13,4060.04,21294,427,7,11879.21,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-14,4203.1,21774,400,5,7996.84,active
+[Synthetic] Reels - Declining ROAS,Instagram,2026-12-15,3954.53,20438,402,8,12705.23,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-17,1803.02,8594,252,16,26642.88,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-18,1714.95,9066,245,18,32069.92,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-19,1434.49,7593,205,10,16607.19,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-20,2051.89,9478,297,23,40603.86,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-21,2206.93,9879,305,17,31152.49,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-22,1740.98,8369,248,14,24293.39,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-23,1955.38,9416,283,20,32468.82,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-24,1664.31,8577,257,15,22901.9,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-25,1844.03,9023,255,12,20635.91,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-26,1838.13,8784,272,9,16098.46,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-27,1714.68,9283,259,11,19657.53,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-28,2012.02,9208,278,17,29240.4,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-29,1842.95,9627,280,23,35525.49,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-09-30,2000.0,9525,311,13,23671.43,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-01,1851.37,8671,261,15,25754.53,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-02,1627.66,7875,242,16,24267.81,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-03,1832.59,8808,256,11,17694.19,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-04,1884.67,8600,271,23,36830.42,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-05,1945.46,9023,272,24,41840.03,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-06,1424.0,9397,240,14,25020.16,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-07,1788.34,8771,243,18,32327.36,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-08,1674.28,8960,252,13,22909.33,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-09,1699.22,7762,228,10,18363.59,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-10,1700.02,8976,253,20,34161.21,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-11,1375.7,8115,216,14,22718.17,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-12,1955.7,8372,276,15,24666.2,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-13,1710.55,9155,260,18,29703.34,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-14,1826.18,9118,264,17,29600.96,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-15,1987.11,9171,273,16,26782.89,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-16,2144.49,9075,295,12,20621.62,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-17,2116.0,10134,311,17,28535.77,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-18,1676.14,8434,249,14,22181.31,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-19,2098.61,9281,286,20,34666.42,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-20,2138.11,9218,275,10,16434.0,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-21,2084.81,9312,282,8,12844.57,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-22,2317.09,9855,304,17,28885.27,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-23,2071.28,10144,306,17,29588.69,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-24,1806.67,9010,259,20,31497.92,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-25,1674.0,9406,245,23,38135.27,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-26,2017.69,9474,278,19,33909.44,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-27,1822.22,8284,252,18,29431.94,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-28,1635.73,8007,228,19,30486.42,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-29,2152.03,9552,269,20,34091.44,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-30,1866.99,9419,275,17,26809.08,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-10-31,2143.36,10240,311,15,26729.8,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-01,1898.95,8976,276,12,18382.7,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-02,1851.8,8811,265,14,21234.35,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-03,1682.03,8341,255,18,32164.28,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-04,1932.22,9559,285,20,34331.68,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-05,2004.44,9453,285,21,37254.42,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-06,1623.57,8420,229,10,16393.25,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-07,2112.27,9555,282,21,34275.3,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-08,2041.98,9152,279,15,26123.96,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-09,1874.95,8813,265,15,26207.81,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-10,1810.46,9031,259,12,22650.66,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-11,1857.06,8622,264,24,40028.8,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-12,1878.09,9233,265,12,20725.48,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-13,2344.19,9906,295,18,29499.19,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-14,1663.14,8500,242,15,25419.03,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-15,1932.43,9526,273,12,20739.18,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-16,1779.36,8417,261,10,18105.98,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-17,2331.45,9456,292,25,40930.95,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-18,1689.3,8556,245,11,19013.26,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-19,1997.46,9037,277,18,33845.35,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-20,1591.32,9168,249,18,30413.64,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-21,2067.43,8662,285,12,19380.87,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-22,1893.77,9026,273,16,26907.4,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-23,1722.79,8414,245,15,26878.09,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-24,1853.95,8788,257,15,26507.75,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-25,2069.3,9705,309,15,25514.38,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-26,1821.4,8929,259,15,25609.64,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-27,1678.57,8428,238,12,22629.58,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-28,1846.98,9199,282,18,29187.08,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-29,1644.29,8248,246,13,23458.46,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-11-30,1678.32,8419,234,9,14089.64,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-01,1679.21,8463,253,19,33390.36,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-02,4074.02,7285,229,12,21506.28,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-03,4369.99,9396,248,11,19146.57,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-04,4685.91,9568,295,23,39914.0,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-05,4473.2,8214,254,25,39784.06,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-06,5611.41,10358,302,15,26908.8,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-07,5107.11,9199,282,16,28520.57,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-08,4471.12,7862,241,13,23387.26,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-09,5577.32,9667,327,11,18241.64,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-10,3849.81,8359,216,15,27967.61,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-11,5230.03,9009,287,11,19979.81,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-12,4777.63,9040,277,16,30238.77,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-13,4975.89,8805,269,14,20963.77,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-14,4394.42,9372,249,18,29219.77,active
+[Synthetic] Retargeting - Spend Spike,Facebook,2026-12-15,4079.71,7882,239,17,32898.94,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-17,4881.21,19201,505,27,36339.11,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-18,4112.41,17728,461,16,25802.44,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-19,4419.75,19079,492,29,40922.22,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-20,3569.52,14851,374,23,37208.25,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-21,4116.58,16562,406,14,22175.37,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-22,3537.96,17441,416,16,23862.27,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-23,4595.05,20293,498,22,33070.34,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-24,3656.49,17875,440,18,27923.45,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-25,3735.62,17115,393,21,28411.67,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-26,3741.28,19016,435,21,30803.99,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-27,3774.89,17736,429,22,33463.94,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-28,3707.12,16995,406,17,22475.45,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-29,3384.07,17228,411,23,36414.7,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-09-30,4453.11,19953,480,26,35370.67,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-01,4278.48,17595,473,17,28186.28,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-02,3558.82,17169,428,19,27048.9,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-03,3833.81,18147,448,18,28343.98,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-04,3819.0,17813,446,17,26544.66,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-05,4981.44,21749,533,28,40876.32,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-06,3940.42,17419,447,21,33068.6,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-07,3272.11,17129,388,20,29768.08,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-08,3450.29,16288,392,17,26343.98,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-09,4024.89,18023,440,25,35798.22,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-10,3783.9,18052,405,10,16362.4,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-11,3778.95,16731,422,19,28652.62,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-12,4805.22,19221,513,19,29591.49,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-13,3980.55,16902,445,30,43766.84,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-14,4793.13,19773,507,15,23869.94,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-15,4882.42,19323,519,22,32007.59,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-16,4672.73,20457,516,25,37520.59,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-17,4585.12,20067,515,26,38583.1,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-18,3775.74,15407,421,19,30042.35,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-19,4145.1,17219,455,27,40145.69,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-20,4322.85,19505,466,26,39936.47,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-21,4103.63,18587,457,13,19195.91,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-22,3932.58,20909,477,28,41089.38,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-23,3077.15,14997,382,13,20899.13,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-24,4914.01,20145,512,20,31700.35,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-25,3437.98,16644,420,17,28398.06,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-26,4546.3,18921,507,23,33092.7,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-27,3772.31,16612,441,24,35843.47,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-28,4265.57,18489,472,25,38080.15,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-29,4163.56,18898,452,27,37243.42,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-30,3629.9,16815,446,15,21888.24,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-10-31,4746.2,20032,498,22,31361.8,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-01,3802.97,17717,461,20,29095.53,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-02,3553.65,17435,395,17,24516.68,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-03,4768.37,20386,492,17,24796.17,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-04,4091.78,17776,474,20,30135.24,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-05,3928.91,16579,413,23,35686.26,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-06,4509.98,19738,485,24,37059.55,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-07,4101.75,17873,425,23,37329.61,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-08,3725.06,17260,437,19,28731.58,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-09,4149.76,19852,475,12,17144.52,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-10,3934.29,17740,453,15,20892.58,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-11,3879.63,17391,437,8,11606.55,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-12,4682.92,18995,508,18,27493.41,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-13,4777.03,20254,519,17,25217.46,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-14,4250.79,19433,469,19,28158.33,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-15,3823.94,19853,448,24,35341.71,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-16,4750.34,20014,524,26,37319.13,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-17,4328.33,19234,454,21,31222.46,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-18,3552.75,18576,397,23,35718.77,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-19,3801.8,17892,421,16,24194.3,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-20,4407.02,19496,460,17,25729.05,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-21,3747.95,17157,420,22,30913.69,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-22,3349.73,16315,381,20,29395.83,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-23,3956.46,16640,411,14,21679.95,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-24,3637.42,16802,382,14,20506.64,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-25,4058.52,17759,460,22,33187.89,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-26,4199.48,19553,459,23,36004.16,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-27,3666.04,16999,390,14,20271.25,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-28,3906.82,15377,418,24,37038.08,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-29,4451.12,17648,437,12,17582.58,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-11-30,3855.22,18670,443,22,34758.86,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-01,4182.16,18554,466,20,29325.77,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-02,4383.83,20130,275,11,17057.38,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-03,4041.62,18806,255,11,17300.09,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-04,4135.35,19258,251,12,16275.99,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-05,3781.81,18400,235,9,13139.69,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-06,4095.71,18010,241,9,14069.14,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-07,3414.38,15781,220,7,10438.96,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-08,5719.08,20652,311,8,12588.4,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-09,4117.74,19397,253,17,25794.11,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-10,4689.66,19722,272,7,10884.2,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-11,3514.41,17042,222,11,17305.19,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-12,4336.14,17776,261,14,22654.15,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-13,3869.82,17912,247,12,18569.58,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-14,4099.01,16871,267,9,14532.29,active
+[Synthetic] Stories - CTR Drop,Instagram,2026-12-15,4043.23,18093,255,6,8147.23,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-17,1634.88,25233,336,12,23251.91,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-18,2119.37,25611,401,26,50149.56,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-19,1932.34,26023,393,17,32980.91,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-20,1686.37,24811,359,18,34334.44,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-21,1687.36,23274,363,14,25885.66,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-22,1816.82,24182,363,23,44888.37,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-23,1749.85,24030,394,17,35440.53,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-24,2404.9,28151,460,22,42268.76,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-25,1698.01,22454,325,16,30820.77,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-26,1716.53,22299,329,11,22003.92,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-27,1628.04,23489,304,17,31087.58,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-28,2221.92,28285,451,28,53804.25,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-29,2280.99,28200,431,16,31547.39,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-09-30,1518.55,24410,320,12,22929.73,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-01,2082.14,25368,417,23,42091.24,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-02,1666.21,25056,345,20,37938.3,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-03,1961.01,27056,404,23,44394.83,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-04,1945.65,23431,349,22,45029.54,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-05,1823.31,24608,373,13,26658.71,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-06,2205.99,25443,408,26,55303.85,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-07,1931.63,24029,346,16,29892.14,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-08,1965.16,27498,426,30,55681.81,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-09,1721.39,21052,332,12,22397.3,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-10,1768.43,24157,364,18,36007.79,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-11,1859.86,25757,346,10,18275.91,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-12,1724.36,24659,370,27,52000.13,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-13,1944.11,24800,382,14,27247.47,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-14,1878.21,25278,377,17,32107.77,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-15,1663.34,23220,339,13,25345.71,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-16,2049.57,26777,430,23,43534.44,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-17,1659.67,24097,340,12,22440.0,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-18,2087.65,27356,414,27,51310.6,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-19,1872.37,25512,391,26,49913.14,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-20,1627.14,21857,340,7,12152.64,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-21,1671.87,22482,354,12,22204.45,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-22,1785.35,24058,374,13,25897.22,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-23,1911.98,27476,398,15,26884.38,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-24,2064.28,27656,401,24,44409.3,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-25,2099.68,26562,419,28,53550.58,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-26,1707.85,22412,322,19,37507.05,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-27,1969.79,25574,397,20,35627.39,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-28,1992.97,25667,388,16,31246.06,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-29,1940.21,24914,381,25,45909.51,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-30,1717.63,25103,364,16,32019.84,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-10-31,2470.16,26074,429,12,23090.92,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-01,1834.49,24204,369,21,40377.1,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-02,1812.77,25540,365,18,32872.23,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-03,2166.62,30343,449,16,31230.93,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-04,2054.38,26109,404,20,36822.68,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-05,1686.12,23164,326,21,39978.43,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-06,1831.07,26553,363,19,36785.94,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-07,1640.05,23025,319,9,15930.41,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-08,1551.61,23037,333,13,23685.03,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-09,1868.95,25172,355,18,33846.98,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-10,2100.48,27049,397,19,38093.61,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-11,1935.52,25857,381,14,25870.7,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-12,1778.89,25082,375,19,36941.72,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-13,1863.91,22366,355,28,53427.09,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-14,1431.34,21676,295,13,24622.51,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-15,1957.4,26231,364,12,23791.53,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-16,1918.57,24030,370,13,23277.78,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-17,1975.18,27227,390,19,36708.21,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-18,1645.15,23312,326,21,39810.76,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-19,1769.75,22189,348,14,28786.92,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-20,1616.62,23246,342,17,34903.24,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-21,1831.43,24019,367,17,30978.13,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-22,1962.28,27162,400,15,26886.92,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-23,1768.93,26922,361,17,33541.3,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-24,2001.12,23885,381,19,38037.23,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-25,1743.85,24187,344,16,31242.01,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-26,1834.4,23834,368,18,34459.13,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-27,2260.16,26100,431,28,54572.45,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-28,1970.28,25969,403,26,50999.61,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-29,1940.27,24651,372,12,22036.21,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-11-30,2086.81,27270,424,21,41453.77,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-01,2046.54,26820,408,25,46879.5,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-02,1832.84,25037,374,13,24352.51,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-03,1726.96,24506,376,21,41424.41,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-04,2184.32,28375,442,19,36420.55,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-05,1904.2,26078,373,23,41939.51,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-06,1533.7,24309,315,4,7662.93,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-07,1578.18,24888,331,2,3556.45,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-08,1861.53,25060,370,4,7016.22,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-09,1556.19,22045,321,11,20608.21,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-10,1732.7,23069,341,5,9182.27,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-11,1852.44,24853,380,6,11108.82,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-12,1483.07,22852,313,5,9785.52,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-13,1672.61,23192,343,8,15826.95,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-14,1743.97,23573,372,6,12352.54,active
+[Synthetic] Display - Conversion Drop,Google Ads,2026-12-15,1748.32,25986,389,3,5597.95,active
